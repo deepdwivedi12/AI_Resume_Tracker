@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CareerOS Dashboard</title>
+
+<link rel="stylesheet" href="css/dashboard.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<div class="logo">
+⚡ CareerOS
+</div>
+
+<ul>
+
+<li class="active">Dashboard</li>
+
+<li>Resume Analyzer</li>
+
+<li>JD Match</li>
+
+<li>Resume Builder</li>
+
+<li>Mock Interview</li>
+
+<li>Career Roadmap</li>
+
+<li>Skill Gap</li>
+
+<li>DSA Tracker</li>
+
+<li>Achievements</li>
+
+<li>Settings</li>
+
+</ul>
+
+</div>
+
+<div class="main">
+
+<div class="topbar">
+
+<div>
+<h1>Welcome Back, Deep 👋</h1>
+<p>Track your placement journey</p>
+</div>
+
+<div class="profile">
+Level 1
+</div>
+
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>Total XP</h3>
+<h2 id="xp">80</h2>
+</div>
+
+<div class="card">
+<h3>Resume Score</h3>
+<h2>78%</h2>
+</div>
+
+<div class="card">
+<h3>Interview Readiness</h3>
+<h2>82%</h2>
+</div>
+
+<div class="card">
+<h3>Badges</h3>
+<h2>4</h2>
+</div>
+
+</div>
+
+<div class="grid">
+
+<div class="panel">
+
+<h2>Level Progress</h2>
+
+<div class="progress-circle">
+1
+</div>
+
+<p>80 / 500 XP</p>
+
+<div class="progress-bar">
+<div class="fill"></div>
+</div>
+
+<button onclick="gainXP()">
+Gain XP
+</button>
+
+</div>
+
+<div class="panel">
+
+<h2>Weekly Performance</h2>
+
+<div class="chart">
+
+<div class="bar" style="height:40%"></div>
+<div class="bar" style="height:65%"></div>
+<div class="bar" style="height:50%"></div>
+<div class="bar" style="height:90%"></div>
+<div class="bar" style="height:70%"></div>
+<div class="bar" style="height:80%"></div>
+<div class="bar" style="height:95%"></div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="tasks-panel">
+
+<h2>Today's Tasks</h2>
+
+<div class="task">
+Solve 2 DSA Problems
+</div>
+
+<div class="task">
+Optimize Resume ATS Score
+</div>
+
+<div class="task">
+Complete Mock Interview
+</div>
+
+<div class="task">
+Learn JavaScript Concepts
+</div>
+
+</div>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

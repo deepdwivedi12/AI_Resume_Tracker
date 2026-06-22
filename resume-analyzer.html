@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Resume Analyzer</title>
+
+<link rel="stylesheet" href="css/resume.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📄 Resume Analyzer</h1>
+
+<p>
+Upload your resume and get instant ATS insights.
+</p>
+
+<div class="upload-box" id="dropArea">
+
+<input type="file" id="resumeFile" hidden>
+
+<h2>Drag & Drop Resume</h2>
+
+<p>or click below</p>
+
+<button onclick="document.getElementById('resumeFile').click()">
+Choose Resume
+</button>
+
+</div>
+
+<div class="results">
+
+<div class="score-card">
+
+<h3>ATS Score</h3>
+
+<h1 id="score">0%</h1>
+
+</div>
+
+<div class="feedback">
+
+<h2>Suggestions</h2>
+
+<ul id="feedbackList">
+
+<li>Upload a resume to begin analysis.</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="js/resume.js"></script>
+
+</body>
+
+</html>
